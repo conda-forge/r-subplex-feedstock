@@ -3,7 +3,7 @@
 
 package:
   name: r-subplex
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 07a9ea8cba46a6eec037f8c6e87279c122479ccc560a96bd3086d653f95d69b7
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
